@@ -34,3 +34,20 @@ describe("ProductCard", () => {
     expect(screen.getByText("Audio")).toBeTruthy();
   });
 });
+
+describe("ProductCard low-stock label (FR-12)", () => {
+  it.each([1, 3, 5])("shows 'Only N left' when %i are in stock", (stock) => {
+    renderCard({ ...headphones, stock });
+    expect(screen.getByText(`Only ${stock} left`)).toBeTruthy();
+  });
+
+  it("shows 'Out of stock' when none are left", () => {
+    renderCard({ ...headphones, stock: 0 });
+    expect(screen.getByText("Out of stock")).toBeTruthy();
+  });
+
+  it.each([6, 24])("shows no label when %i are in stock", (stock) => {
+    renderCard({ ...headphones, stock });
+    expect(screen.queryByText(/left|Out of stock/)).toBeNull();
+  });
+});

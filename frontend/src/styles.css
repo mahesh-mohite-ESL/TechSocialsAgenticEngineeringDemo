@@ -335,3 +335,17 @@ select {
   padding: 2rem;
   text-align: center;
 }
+
+.stock-label {
+  margin: 0.35rem 0 0;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.stock-label.low {
+  color: #8a4b00;
+}
+
+.stock-label.out {
+  color: var(--danger);
+}
