@@ -73,3 +73,11 @@ def list_orders(session: Session, user_id: int) -> list[Order]:
             select(Order).where(Order.user_id == user_id).order_by(Order.created_at.desc())
         ).all()
     )
+
+
+def get_order_for_user(session: Session, order_id: int, user_id: int) -> Order | None:
+    """The order, or None if it doesn't exist or belongs to someone else (FR-10)."""
+    order = session.get(Order, order_id)
+    if order is None or order.user_id != user_id:
+        return None
+    return order
