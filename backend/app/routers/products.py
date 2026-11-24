@@ -4,13 +4,20 @@ from sqlmodel import Session, select
 from app.db import get_session
 from app.models import Product
 from app.schemas import ProductRead
+from app.services.catalogue import SortOption, search_products
 
 router = APIRouter(prefix="/api", tags=["catalogue"])
 
 
 @router.get("/products", response_model=list[ProductRead])
-def list_products(session: Session = Depends(get_session)) -> list[Product]:
-    return list(session.exec(select(Product).order_by(Product.name)).all())
+def list_products(
+    q: str | None = None,
+    category: str | None = None,
+    sort: SortOption = "name",
+    session: Session = Depends(get_session),
+) -> list[Product]:
+    """Products matching an optional keyword (FR-01) and category (FR-02), sorted (FR-03)."""
+    return search_products(session, q=q, category=category, sort=sort)
 
 
 @router.get("/products/{product_id}", response_model=ProductRead)

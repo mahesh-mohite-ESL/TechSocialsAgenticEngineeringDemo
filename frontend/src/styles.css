@@ -297,3 +297,41 @@ select {
   clip: rect(0 0 0 0);
   white-space: nowrap;
 }
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.5rem;
+  align-items: flex-end;
+  margin-bottom: 1rem;
+}
+
+.search-form,
+.filter-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.search-form {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 0.25rem 0.5rem;
+}
+
+.search-form label {
+  flex-basis: 100%;
+}
+
+.search-form input {
+  min-width: 16rem;
+}
+
+.empty-state {
+  background: var(--surface);
+  border: 1px dashed var(--line);
+  border-radius: 10px;
+  padding: 2rem;
+  text-align: center;
+}

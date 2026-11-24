@@ -63,12 +63,29 @@ export async function apiRequest<T>(path: string, options: RequestOptions = {}):
   return (await response.json()) as T;
 }
 
+export type ProductSort = "name" | "price_asc" | "price_desc";
+
+export interface ProductFilters {
+  q?: string;
+  category?: string;
+  sort?: ProductSort;
+}
+
+function productsPath(filters: ProductFilters): string {
+  const params = new URLSearchParams();
+  if (filters.q?.trim()) params.set("q", filters.q.trim());
+  if (filters.category) params.set("category", filters.category);
+  if (filters.sort && filters.sort !== "name") params.set("sort", filters.sort);
+  const query = params.toString();
+  return query ? `/api/products?${query}` : "/api/products";
+}
+
 export const api = {
   login: (email: string, password: string) =>
     apiRequest<LoginResponse>("/api/auth/login", { method: "POST", body: { email, password } }),
   me: () => apiRequest<User>("/api/auth/me"),
 
-  listProducts: () => apiRequest<Product[]>("/api/products"),
+  listProducts: (filters: ProductFilters = {}) => apiRequest<Product[]>(productsPath(filters)),
   getProduct: (id: number) => apiRequest<Product>(`/api/products/${id}`),
   listCategories: () => apiRequest<string[]>("/api/categories"),
 
