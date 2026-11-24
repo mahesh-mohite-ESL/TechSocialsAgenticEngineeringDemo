@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm test *)",
+      "Bash(npm run test:backend *)",
+      "Bash(npm run test:frontend *)",
+      "Bash(npm run lint *)"
+    ],
+    "deny": ["Read(./backend/.env)"]
+  }
+}
