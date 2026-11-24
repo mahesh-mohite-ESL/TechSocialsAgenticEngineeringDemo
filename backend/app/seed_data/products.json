@@ -1,0 +1,422 @@
+[
+  {
+    "name": "Aurora Wireless Headphones",
+    "description": "Over-ear Bluetooth headphones with active noise cancelling and 40-hour battery.",
+    "category": "Audio",
+    "price_paise": 799900,
+    "stock": 24
+  },
+  {
+    "name": "Breeze True Wireless Earbuds",
+    "description": "Compact earbuds with a pocket charging case and touch controls.",
+    "category": "Audio",
+    "price_paise": 349900,
+    "stock": 40
+  },
+  {
+    "name": "Cadence Bluetooth Speaker",
+    "description": "Waterproof portable speaker with deep bass and 15-hour playtime.",
+    "category": "Audio",
+    "price_paise": 429900,
+    "stock": 3
+  },
+  {
+    "name": "Echo Studio Soundbar",
+    "description": "2.1-channel soundbar with a wireless subwoofer for TVs.",
+    "category": "Audio",
+    "price_paise": 1299900,
+    "stock": 9
+  },
+  {
+    "name": "Lyric Wired Earphones",
+    "description": "Lightweight in-ear earphones with an inline microphone.",
+    "category": "Audio",
+    "price_paise": 59900,
+    "stock": 120
+  },
+  {
+    "name": "Pulse Sports Neckband",
+    "description": "Sweat-resistant neckband earphones for running and workouts.",
+    "category": "Audio",
+    "price_paise": 149900,
+    "stock": 0
+  },
+  {
+    "name": "Tempo Studio Monitor Headphones",
+    "description": "Closed-back wired headphones tuned for mixing and editing.",
+    "category": "Audio",
+    "price_paise": 949900,
+    "stock": 7
+  },
+  {
+    "name": "Vinyl Turntable Classic",
+    "description": "Belt-drive record player with built-in preamp and USB output.",
+    "category": "Audio",
+    "price_paise": 1599900,
+    "stock": 4
+  },
+  {
+    "name": "Apex 4K Action Camera",
+    "description": "Rugged action camera that records 4K video at 60 fps with image stabilisation.",
+    "category": "Cameras",
+    "price_paise": 1899900,
+    "stock": 12
+  },
+  {
+    "name": "Lumen Mirrorless Camera Body",
+    "description": "24 MP mirrorless camera body with fast autofocus.",
+    "category": "Cameras",
+    "price_paise": 6499900,
+    "stock": 5
+  },
+  {
+    "name": "Lumen 50mm Prime Lens",
+    "description": "Bright f/1.8 prime lens for portraits and low light.",
+    "category": "Cameras",
+    "price_paise": 1499900,
+    "stock": 10
+  },
+  {
+    "name": "Snap Instant Camera",
+    "description": "Instant film camera that prints credit-card sized photos.",
+    "category": "Cameras",
+    "price_paise": 699900,
+    "stock": 18
+  },
+  {
+    "name": "Vista Dash Camera",
+    "description": "Front and rear dash camera with night vision and loop recording.",
+    "category": "Cameras",
+    "price_paise": 599900,
+    "stock": 22
+  },
+  {
+    "name": "Halo Ring Light",
+    "description": "18-inch LED ring light with a phone holder and tripod.",
+    "category": "Cameras",
+    "price_paise": 249900,
+    "stock": 35
+  },
+  {
+    "name": "Strata Camera Tripod",
+    "description": "Aluminium tripod with a ball head and quick-release plate.",
+    "category": "Cameras",
+    "price_paise": 329900,
+    "stock": 2
+  },
+  {
+    "name": "Nova Gaming Console",
+    "description": "Home console with 1 TB storage and 4K output.",
+    "category": "Gaming",
+    "price_paise": 4999900,
+    "stock": 6
+  },
+  {
+    "name": "Nova Wireless Controller",
+    "description": "Rechargeable controller with adaptive triggers.",
+    "category": "Gaming",
+    "price_paise": 549900,
+    "stock": 30
+  },
+  {
+    "name": "Rift Mechanical Keyboard",
+    "description": "RGB mechanical keyboard with hot-swappable switches.",
+    "category": "Gaming",
+    "price_paise": 749900,
+    "stock": 15
+  },
+  {
+    "name": "Rift Gaming Mouse",
+    "description": "Lightweight mouse with a 26,000 DPI sensor.",
+    "category": "Gaming",
+    "price_paise": 399900,
+    "stock": 25
+  },
+  {
+    "name": "Orbit Gaming Headset",
+    "description": "Surround-sound headset with a detachable boom mic.",
+    "category": "Gaming",
+    "price_paise": 499900,
+    "stock": 1
+  },
+  {
+    "name": "Pixel Retro Handheld",
+    "description": "Handheld console preloaded with indie retro games.",
+    "category": "Gaming",
+    "price_paise": 899900,
+    "stock": 0
+  },
+  {
+    "name": "Summit Gaming Chair",
+    "description": "Ergonomic chair with lumbar support and 4D armrests.",
+    "category": "Gaming",
+    "price_paise": 1899900,
+    "stock": 8
+  },
+  {
+    "name": "Arena 27-inch Gaming Monitor",
+    "description": "27-inch QHD monitor with a 165 Hz refresh rate.",
+    "category": "Gaming",
+    "price_paise": 2499900,
+    "stock": 11
+  },
+  {
+    "name": "Zenith 14 Ultrabook",
+    "description": "14-inch thin and light laptop with 16 GB RAM and 512 GB SSD.",
+    "category": "Laptops",
+    "price_paise": 7499900,
+    "stock": 9
+  },
+  {
+    "name": "Zenith 16 Pro Laptop",
+    "description": "16-inch performance laptop with a dedicated graphics card.",
+    "category": "Laptops",
+    "price_paise": 12999900,
+    "stock": 4
+  },
+  {
+    "name": "Atlas 15 Business Laptop",
+    "description": "Durable 15-inch laptop with a fingerprint reader and long battery life.",
+    "category": "Laptops",
+    "price_paise": 6299900,
+    "stock": 14
+  },
+  {
+    "name": "Spark 11 Chromebook",
+    "description": "Affordable 11-inch laptop for students and browsing.",
+    "category": "Laptops",
+    "price_paise": 2199900,
+    "stock": 20
+  },
+  {
+    "name": "Forge 17 Gaming Laptop",
+    "description": "17-inch gaming laptop with a 240 Hz display.",
+    "category": "Laptops",
+    "price_paise": 15999900,
+    "stock": 3
+  },
+  {
+    "name": "Atlas Laptop Stand",
+    "description": "Adjustable aluminium stand that raises your screen to eye level.",
+    "category": "Laptops",
+    "price_paise": 199900,
+    "stock": 45
+  },
+  {
+    "name": "Voyager Laptop Backpack",
+    "description": "Water-resistant backpack with a padded 16-inch laptop sleeve.",
+    "category": "Laptops",
+    "price_paise": 279900,
+    "stock": 38
+  },
+  {
+    "name": "Comet X Smartphone",
+    "description": "6.7-inch AMOLED smartphone with a triple camera and 5G.",
+    "category": "Phones",
+    "price_paise": 6999900,
+    "stock": 13
+  },
+  {
+    "name": "Comet Lite Smartphone",
+    "description": "6.4-inch smartphone with all-day battery and 5G.",
+    "category": "Phones",
+    "price_paise": 2499900,
+    "stock": 27
+  },
+  {
+    "name": "Comet Fold Smartphone",
+    "description": "Foldable smartphone with a 7.6-inch inner display.",
+    "category": "Phones",
+    "price_paise": 14999900,
+    "stock": 2
+  },
+  {
+    "name": "Kite Feature Phone",
+    "description": "Simple 4G feature phone with a long-lasting battery.",
+    "category": "Phones",
+    "price_paise": 249900,
+    "stock": 60
+  },
+  {
+    "name": "Comet X Clear Case",
+    "description": "Slim transparent case with raised edges for Comet X.",
+    "category": "Phones",
+    "price_paise": 79900,
+    "stock": 80
+  },
+  {
+    "name": "Volt 20W Fast Charger",
+    "description": "USB-C power adapter that fast-charges phones and earbuds.",
+    "category": "Phones",
+    "price_paise": 129900,
+    "stock": 100
+  },
+  {
+    "name": "Volt 10,000 mAh Power Bank",
+    "description": "Pocket power bank with USB-C and USB-A ports.",
+    "category": "Phones",
+    "price_paise": 179900,
+    "stock": 55
+  },
+  {
+    "name": "Shield Tempered Glass Protector",
+    "description": "Scratch-resistant glass screen protector, pack of two.",
+    "category": "Phones",
+    "price_paise": 49900,
+    "stock": 150
+  },
+  {
+    "name": "Beacon Smart Speaker",
+    "description": "Voice-controlled smart speaker with room-filling sound.",
+    "category": "Smart Home",
+    "price_paise": 449900,
+    "stock": 19
+  },
+  {
+    "name": "Glow Smart Bulb",
+    "description": "Colour-changing Wi-Fi bulb you can schedule from your phone.",
+    "category": "Smart Home",
+    "price_paise": 89900,
+    "stock": 90
+  },
+  {
+    "name": "Guardian Video Doorbell",
+    "description": "HD video doorbell with motion alerts and two-way talk.",
+    "category": "Smart Home",
+    "price_paise": 899900,
+    "stock": 5
+  },
+  {
+    "name": "Guardian Indoor Camera",
+    "description": "1080p indoor security camera with night vision.",
+    "category": "Smart Home",
+    "price_paise": 299900,
+    "stock": 33
+  },
+  {
+    "name": "Haven Smart Plug",
+    "description": "Wi-Fi smart plug with energy monitoring.",
+    "category": "Smart Home",
+    "price_paise": 109900,
+    "stock": 70
+  },
+  {
+    "name": "Breeze Air Purifier",
+    "description": "HEPA air purifier for rooms up to 400 sq ft.",
+    "category": "Smart Home",
+    "price_paise": 1199900,
+    "stock": 0
+  },
+  {
+    "name": "Robo Vacuum S2",
+    "description": "Robot vacuum with lidar mapping and app control.",
+    "category": "Smart Home",
+    "price_paise": 2799900,
+    "stock": 6
+  },
+  {
+    "name": "Thermo Smart Thermostat",
+    "description": "Learning thermostat that adjusts to your schedule.",
+    "category": "Smart Home",
+    "price_paise": 1399900,
+    "stock": 9
+  },
+  {
+    "name": "Stride Fitness Band",
+    "description": "Slim fitness band with heart-rate and sleep tracking.",
+    "category": "Wearables",
+    "price_paise": 299900,
+    "stock": 48
+  },
+  {
+    "name": "Stride Smartwatch 2",
+    "description": "AMOLED smartwatch with GPS and contactless payments.",
+    "category": "Wearables",
+    "price_paise": 1999900,
+    "stock": 16
+  },
+  {
+    "name": "Stride Smartwatch 2 Sport Strap",
+    "description": "Breathable silicone strap for Stride Smartwatch 2.",
+    "category": "Wearables",
+    "price_paise": 129900,
+    "stock": 40
+  },
+  {
+    "name": "Orbit Smart Ring",
+    "description": "Titanium smart ring that tracks sleep and activity.",
+    "category": "Wearables",
+    "price_paise": 2199900,
+    "stock": 3
+  },
+  {
+    "name": "Vision AR Glasses",
+    "description": "Lightweight AR glasses that mirror your phone screen.",
+    "category": "Wearables",
+    "price_paise": 3999900,
+    "stock": 4
+  },
+  {
+    "name": "Kids Locator Watch",
+    "description": "Kids' watch with GPS location and SOS calling.",
+    "category": "Wearables",
+    "price_paise": 499900,
+    "stock": 21
+  },
+  {
+    "name": "Stride Smart Scale",
+    "description": "Wi-Fi body-composition scale that syncs with the Stride app.",
+    "category": "Wearables",
+    "price_paise": 349900,
+    "stock": 26
+  },
+  {
+    "name": "Link USB-C Hub 7-in-1",
+    "description": "Hub with HDMI, SD card reader, USB-A and 100 W pass-through charging.",
+    "category": "Accessories",
+    "price_paise": 349900,
+    "stock": 37
+  },
+  {
+    "name": "Link USB-C Cable 2 m",
+    "description": "Braided USB-C to USB-C cable rated for 100 W charging.",
+    "category": "Accessories",
+    "price_paise": 69900,
+    "stock": 200
+  },
+  {
+    "name": "Vault 1 TB Portable SSD",
+    "description": "Pocket-size SSD with read speeds up to 1,050 MB/s.",
+    "category": "Accessories",
+    "price_paise": 899900,
+    "stock": 17
+  },
+  {
+    "name": "Vault 128 GB microSD Card",
+    "description": "High-speed microSD card for cameras, phones and consoles.",
+    "category": "Accessories",
+    "price_paise": 119900,
+    "stock": 85
+  },
+  {
+    "name": "Desk Wireless Charging Pad",
+    "description": "15 W Qi wireless charger for phones and earbuds.",
+    "category": "Accessories",
+    "price_paise": 159900,
+    "stock": 44
+  },
+  {
+    "name": "Clarity HD Webcam",
+    "description": "1080p webcam with dual microphones and a privacy shutter.",
+    "category": "Accessories",
+    "price_paise": 399900,
+    "stock": 28
+  },
+  {
+    "name": "Glide Ergonomic Mouse",
+    "description": "Vertical wireless mouse that reduces wrist strain.",
+    "category": "Accessories",
+    "price_paise": 229900,
+    "stock": 31
+  }
+]
