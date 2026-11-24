@@ -74,10 +74,8 @@ def calculate_discount(lines: list[CartLine], code: str | None) -> int:
     percent = DISCOUNT_CODES.get(code)
     if percent is None:
         raise CartError("That discount code isn't valid")
-    if not lines:
-        return 0
-    discountable = max(line.line_total_paise for line in lines)
-    return (discountable * percent + 50) // 100
+    subtotal = sum(line.line_total_paise for line in lines)
+    return (subtotal * percent + 50) // 100
 
 
 def summarize(session: Session, user_id: int, code: str | None = None) -> CartSummary:
@@ -99,15 +97,29 @@ def _find_item(session: Session, user_id: int, product_id: int) -> CartItem | No
     ).first()
 
 
+def _check_quantity(product: Product, quantity: int) -> None:
+    """FR-07: a cart quantity must be between 1 and the product's current stock."""
+    if quantity < 1:
+        raise CartError("Quantity must be at least 1")
+    if product.stock <= 0:
+        raise CartError("This product is out of stock")
+    if quantity > product.stock:
+        raise CartError(f"Only {product.stock} left in stock")
+
+
 def add_item(session: Session, user_id: int, product_id: int, quantity: int) -> None:
     product = session.get(Product, product_id)
     if product is None:
         raise CartError("Product not found", status_code=404)
+    if quantity < 1:
+        raise CartError("Quantity must be at least 1")
     item = _find_item(session, user_id, product_id)
+    new_quantity = quantity + (item.quantity if item else 0)
+    _check_quantity(product, new_quantity)
     if item is None:
-        item = CartItem(user_id=user_id, product_id=product_id, quantity=quantity)
+        item = CartItem(user_id=user_id, product_id=product_id, quantity=new_quantity)
     else:
-        item.quantity = quantity
+        item.quantity = new_quantity
     session.add(item)
     session.commit()
 
@@ -116,6 +128,8 @@ def set_quantity(session: Session, user_id: int, product_id: int, quantity: int)
     item = _find_item(session, user_id, product_id)
     if item is None:
         raise CartError("That product isn't in your cart", status_code=404)
+    product = session.get(Product, product_id)
+    _check_quantity(product, quantity)
     item.quantity = quantity
     session.add(item)
     session.commit()

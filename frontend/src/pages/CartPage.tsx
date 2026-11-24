@@ -14,6 +14,7 @@ export function CartPage() {
   const [appliedCode, setAppliedCode] = useState<string | undefined>(undefined);
   const [error, setError] = useState<string | null>(null);
   const [placing, setPlacing] = useState(false);
+  const [version, setVersion] = useState(0);
 
   useEffect(() => {
     if (!user) return;
@@ -42,10 +43,16 @@ export function CartPage() {
     setError(null);
     try {
       await action();
-      setCart(await api.getCart(appliedCode));
-      await refreshCart();
     } catch (err) {
       setError((err as Error).message);
+    }
+    // Reload either way, so a rejected change snaps back to the saved quantity (FR-07).
+    try {
+      setCart(await api.getCart(appliedCode));
+      setVersion((current) => current + 1);
+      await refreshCart();
+    } catch {
+      // The error from the action is already on screen.
     }
   }
 
@@ -112,6 +119,7 @@ export function CartPage() {
                       Quantity of {line.name}
                     </label>
                     <input
+                      key={`${line.product_id}-${version}`}
                       id={`qty-${line.product_id}`}
                       type="number"
                       min={1}
