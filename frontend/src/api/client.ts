@@ -107,6 +107,9 @@ export const api = {
       body: { discount_code: discountCode || null },
     }),
 
+  listOrders: () => apiRequest<Order[]>("/api/orders"),
+  getOrder: (id: number) => apiRequest<Order>(`/api/orders/${id}`),
+
   adminListProducts: () => apiRequest<Product[]>("/api/admin/products"),
   adminUpdateProduct: (id: number, changes: ProductChanges) =>
     apiRequest<Product>(`/api/admin/products/${id}`, { method: "PATCH", body: changes }),

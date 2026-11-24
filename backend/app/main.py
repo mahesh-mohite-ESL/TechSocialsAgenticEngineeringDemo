@@ -6,7 +6,7 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI
 
 from app.db import init_db
-from app.routers import admin, auth, cart, checkout, products
+from app.routers import admin, auth, cart, checkout, orders, products
 
 
 @asynccontextmanager
@@ -21,6 +21,7 @@ app.include_router(auth.router)
 app.include_router(products.router)
 app.include_router(cart.router)
 app.include_router(checkout.router)
+app.include_router(orders.router)
 app.include_router(admin.router)
 
 

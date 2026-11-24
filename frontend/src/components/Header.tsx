@@ -24,6 +24,7 @@ export function Header() {
             Shop
           </NavLink>
           <NavLink to="/cart">Cart{user ? ` (${itemCount})` : ""}</NavLink>
+          {user && <NavLink to="/orders">My orders</NavLink>}
           {user?.is_admin && <NavLink to="/admin">Admin</NavLink>}
           {user ? (
             <button

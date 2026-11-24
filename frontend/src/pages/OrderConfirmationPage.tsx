@@ -30,6 +30,7 @@ export function OrderConfirmationPage() {
       </ul>
       <p className="product-price">Total paid: {formatPrice(order.total_paise)}</p>
       <p>
+        <Link to={`/orders/${order.id}`}>View order #{order.id}</Link> ·{" "}
         <Link to="/">Continue shopping</Link>
       </p>
     </section>

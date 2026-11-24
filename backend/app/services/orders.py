@@ -65,3 +65,11 @@ def to_order_read(session: Session, order: Order) -> OrderRead:
             for item in items
         ],
     )
+
+
+def list_orders(session: Session, user_id: int) -> list[Order]:
+    return list(
+        session.exec(
+            select(Order).where(Order.user_id == user_id).order_by(Order.created_at.desc())
+        ).all()
+    )
