@@ -1,0 +1,21 @@
+# Dependencies and build output
+node_modules/
+frontend/dist/
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Local data and secrets
+backend/data/
+backend/.env
+*.db
+
+# Editors and OS files
+.DS_Store
+Thumbs.db
+.idea/
+
+# Personal Claude Code settings (shared settings live in .claude/settings.json)
+.claude/settings.local.json

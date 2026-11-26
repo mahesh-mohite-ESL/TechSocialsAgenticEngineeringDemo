@@ -1,0 +1,4 @@
+fastapi>=0.165,<1
+uvicorn>=0.54,<1
+sqlmodel>=0.0.50,<0.1
+pyjwt>=2.15,<3
