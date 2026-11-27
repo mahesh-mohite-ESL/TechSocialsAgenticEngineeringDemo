@@ -2,7 +2,7 @@ from fastapi import APIRouter, Depends, HTTPException
 from sqlmodel import Session
 
 from app.db import get_session
-from app.models import Order, User
+from app.models import User
 from app.schemas import OrderRead
 from app.security import get_current_user
 from app.services import orders as order_service
@@ -24,11 +24,11 @@ def list_my_orders(
 @router.get("/{order_id}", response_model=OrderRead)
 def get_order(
     order_id: int,
-    _user: User = Depends(get_current_user),
+    user: User = Depends(get_current_user),
     session: Session = Depends(get_session),
 ) -> OrderRead:
-    """One order with its items (FR-10)."""
-    order = session.get(Order, order_id)
+    """One of the signed-in shopper's orders with its items (FR-10)."""
+    order = order_service.get_order_for_user(session, user.id, order_id)
     if order is None:
         raise HTTPException(status_code=404, detail="Order not found")
     return order_service.to_order_read(session, order)

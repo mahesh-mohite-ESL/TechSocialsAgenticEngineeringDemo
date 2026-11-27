@@ -70,6 +70,13 @@ def to_order_read(session: Session, order: Order) -> OrderRead:
 def list_orders(session: Session, user_id: int) -> list[Order]:
     return list(
         session.exec(
-            select(Order).where(Order.user_id == user_id).order_by(Order.created_at.desc())
+            select(Order)
+            .where(Order.user_id == user_id)
+            .order_by(Order.created_at.desc(), Order.id.desc())
         ).all()
     )
+
+
+def get_order_for_user(session: Session, user_id: int, order_id: int) -> Order | None:
+    """The order only if it belongs to this user (None for missing or someone else's)."""
+    return session.exec(select(Order).where(Order.id == order_id, Order.user_id == user_id)).first()
